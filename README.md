@@ -34,3 +34,5 @@ PHP
 MySQL
 
 This project uses HTML, CSS, JavaScript, PHP and MySQL.
+
+Website improvements are being made on a separate branch.
