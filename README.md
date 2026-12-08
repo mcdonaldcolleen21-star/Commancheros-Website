@@ -32,3 +32,5 @@ CSS
 JavaScript
 PHP
 MySQL
+
+This project uses HTML, CSS, JavaScript, PHP and MySQL.
